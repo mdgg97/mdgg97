@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Deniz
 - 👀 I’m interested in hardware and software test development
-- 🌱 I’m currently learning test procedures.
-- 💞️ I’m looking to collaborate with hardware companies.
+- 🌱 I’m currently learning embedded software
+- 💞️ I’m looking to collaborate with hardware and software companies.
 - 📫 How to reach me mustafadenizgokcan48@gmail.com
 
 <!---
