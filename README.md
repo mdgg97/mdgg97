@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Deniz
+- 👋 Hi, I’m Mustafa Deniz
 - 👀 I’m interested in hardware and software test development
 - 🌱 I’m currently learning embedded software
 - 💞️ I’m looking to collaborate with hardware and software companies.
